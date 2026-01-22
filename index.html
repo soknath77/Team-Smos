@@ -1,19 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Team Project</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navbar</title>
+  <link rel="stylesheet" href="index.css" />
 </head>
 <body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">✨ MyWebsite</a>
 
-  <header>
-    <h1>Welcome to Our Team Website</h1>
-  </header>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
 
-  <main>
-    <p>This is a simple GitHub collaboration project.</p>
-  </main>
+      <div class="menu-toggle" id="menuToggle">
+        ☰
+      </div>
+    </div>
+  </nav>
 
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Something Magical</h1>
+      <p>Discover a world of beautiful design and innovation</p>
+      <button class="cta-button">Get Started</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Our Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <h3>Fast</h3>
+        <p>Lightning-quick performance</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>Beautiful</h3>
+        <p>Stunning modern design</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Secure</h3>
+        <p>Enterprise-grade security</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
 </body>
 </html>
